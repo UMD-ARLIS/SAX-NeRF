@@ -1,5 +1,5 @@
 ninja==1.11.1
-opencv-python==4.7.0.68
+opencv-python==4.8.1.78
 tensorboard==2.12.0
 tqdm==4.64.1
 matplotlib==3.7.0
