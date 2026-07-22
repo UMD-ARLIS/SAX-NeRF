@@ -8,5 +8,5 @@ argparse==1.4.0
 PyYAML==6.0
 scikit-image==0.19.3
 imageio==2.25.1
-Pillow==9.5.0
+Pillow==12.3.0
 fvcore
